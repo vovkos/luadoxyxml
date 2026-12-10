@@ -647,8 +647,7 @@ Function::generateDoxygenFilterOutput(const sl::StringRef& indent) {
 		return;
 	}
 
-	char buffer[256];
-	sl::String paramIndent(mem::StorageKind_Transient, buffer, sizeof(buffer));
+	sl::SmallString paramIndent;
 	paramIndent = indent + '\t';
 
 	size_t count = m_paramArray.m_array.getCount();

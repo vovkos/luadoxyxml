@@ -12,6 +12,7 @@
 #pragma once
 
 #include "axl_sl_CmdLineParser.h"
+#include "axl_sl_SmallString.h"
 #include "axl_lex_RagelLexer.h"
 #include "axl_dox_Module.h"
 #include "axl_dox_Parser.h"
